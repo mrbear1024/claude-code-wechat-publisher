@@ -2,6 +2,10 @@
 
 用 Claude Code 实现 Markdown 文章自动排版、图片托管、封面生成、一键发布到微信公众号草稿箱。
 
+## 效果图
+
+![工作流](docs/workflow.svg)
+
 ## 功能
 
 - **Markdown 排版** — 通过 [doocs/md](https://github.com/doocs/md) MCP 服务器将 Markdown 渲染为微信兼容的 HTML
